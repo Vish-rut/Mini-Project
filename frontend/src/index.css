@@ -1,0 +1,9 @@
+/* Always at the top */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Optional: your own custom CSS */
+body {
+  background-color: #f8fafc;
+}
