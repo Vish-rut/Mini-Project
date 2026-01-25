@@ -55,13 +55,13 @@ java Main
 
 ```
 Banking-Management-System/
-├── src/
-│   ├── Account.java          # Account model
-│   ├── Bank.java             # Core banking logic
-│   ├── Customer.java         # Customer entity
-│   ├── Transaction.java      # Transaction handling
-│   ├── Main.java             # Application entry point
-├── README.md
+├── DATABASE/          # Database-related files (schemas / SQL scripts)
+├── backend/           # Backend application logic
+├── frontend/          # Frontend / client-side code
+├── .DS_Store          # macOS system file
+├── .gitignore         # Git ignore rules
+└── README.md          # Project documentation
+
 ```
 
 ---
